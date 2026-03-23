@@ -1,0 +1,52 @@
+{
+  "name": "strapi-plugin-typed-link",
+  "version": "0.1.0",
+  "description": "Reusable typed link component for Strapi v5 — supports website, social platforms, email, phone, and more",
+  "license": "MIT",
+  "author": "ayhid",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ayhid/strapi-plugin-typed-link.git"
+  },
+  "homepage": "https://github.com/ayhid/strapi-plugin-typed-link#readme",
+  "bugs": {
+    "url": "https://github.com/ayhid/strapi-plugin-typed-link/issues"
+  },
+  "keywords": [
+    "strapi",
+    "strapi-plugin",
+    "strapi-v5",
+    "link",
+    "typed-link",
+    "social-link",
+    "component"
+  ],
+  "strapi": {
+    "kind": "plugin",
+    "name": "typed-link",
+    "displayName": "Typed Link"
+  },
+  "files": [
+    "dist",
+    "server/src/components",
+    "strapi-server.js"
+  ],
+  "exports": {
+    "./strapi-server": {
+      "source": "./server/src/index.ts",
+      "import": "./dist/server/index.mjs",
+      "require": "./dist/server/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.server.json",
+    "watch": "tsc -p tsconfig.server.json --watch"
+  },
+  "peerDependencies": {
+    "@strapi/strapi": "^5.0.0"
+  },
+  "devDependencies": {
+    "@strapi/strapi": "^5.0.0",
+    "typescript": "^5.0.0"
+  }
+}
